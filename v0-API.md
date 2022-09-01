@@ -1,1 +1,0 @@
-The initial API is [proposed in the DoWhy repo](https://github.com/py-why/dowhy/wiki/API-for-Global-Causal-Discovery), as is the [discussion page](https://github.com/py-why/dowhy/discussions/518).
