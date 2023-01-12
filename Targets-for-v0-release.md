@@ -11,6 +11,8 @@ v0 release is targeting the following:
             * NOTEARS
         * Deep learning-based algorithms
             * DECI
+        * SCM-based
+            * DirectLINGAM
     * Latent variable
         * Constraint-based
             * GIN
@@ -31,6 +33,8 @@ v0 release is targeting the following:
     * DAG2PDAG: Convert a DAG to a PDAG
     * DAG2ADMG: Convert a DAG to an ADMG (for when the DAG has latent variables)
     * ADMG2PAG: Convert an ADMG to a PAG
+* Discretization of continuous to discrete data
+* Mixed (discrete, continuous) score-based algorithms
 * Consistent extension algorithms (generate a instance of an equivalence class): PAG2ADMG, ADMG2DAG, PDAG2DAG
 * Atomic interventions 
 * Local causal discovery
