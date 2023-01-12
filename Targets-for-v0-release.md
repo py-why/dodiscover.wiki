@@ -4,9 +4,9 @@ v0 release is targeting the following:
     * Fully observed
         * Constraint-based
             * PC
-        * Score-based
+        * [Score-based](https://github.com/orgs/py-why/projects/2/views/1)
             * GES algorithm with BIC score for discrete data
-        * Common baseline algorithms
+        * [Common baseline algorithms](https://github.com/orgs/py-why/projects/5/views/1)
             * GOLEM
             * NOTEARS
         * Deep learning-based algorithms
@@ -14,7 +14,7 @@ v0 release is targeting the following:
         * SCM-based
             * DirectLINGAM
     * Latent variable
-        * Constraint-based
+        * [Constraint-based](https://github.com/orgs/py-why/projects/3/views/1)
             * GIN
             * FCI
             * Psi-FCI
