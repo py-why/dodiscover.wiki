@@ -5,7 +5,7 @@ v0 release is targeting the following:
         * Constraint-based
             * PC
         * Score-based
-            * GES algorithm with BIC score
+            * GES algorithm with BIC score for discrete data
         * Common baseline algorithms
             * GOLEM
             * NOTEARS
